@@ -1,0 +1,18 @@
+/* sections below the hero are added one by one */
+
+/* ── 02 · IDEA (manifesto) ───────────────────────────────── */
+.mf { position: relative; min-height: 100vh; min-height: 100svh; display: grid; align-items: center; padding-block: 12vh; }
+.mf-inner { display: grid; gap: clamp(28px, 5vh, 56px); }
+.mf-eye { opacity: 0.85; }
+.mf-lines { display: grid; gap: clamp(22px, 4.6vh, 46px); }
+.mf-line { display: grid; gap: 8px; }
+.mf-ar { font-size: clamp(2.3rem, 6.2vw, 6.4rem); line-height: 1.28; font-weight: 900; max-width: 18ch; }
+.mf-w { display: inline; will-change: opacity; }
+.mf-hl { position: relative; display: inline; color: var(--on-sun); padding-inline: 0.12em; margin-inline: -0.12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.mf-mark { position: absolute; inset: 6% 0 4% 0; background: var(--sun); transform-origin: 100% 50%; z-index: -1; border-radius: 0.1em; }
+.mf-hl .mf-w { opacity: 1 !important; }
+.mf-fr { direction: ltr; font-size: clamp(0.9rem, 1.2vw, 1.15rem); opacity: 0; transform: translateY(14px); text-align: end; letter-spacing: 0.02em; }
+@media (max-width: 819px) {
+  .mf-ar { font-size: clamp(2.1rem, 9.2vw, 3.2rem); max-width: none; }
+  .mf-fr { text-align: start; font-size: 0.85rem; }
+}

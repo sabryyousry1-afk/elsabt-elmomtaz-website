@@ -1,0 +1,41 @@
+/* ───────────────────────────────────────────────────────────
+   EL SABT EL MOMTAZ — design tokens
+   Colours were sampled from the show's own frames (title card + doc poster),
+   not picked from a palette generator.
+
+   60 / 30 / 10 rule
+   60%  SKY   → the canvas. The dusty, filmic teal-blue of the cloud room.
+   30%  INK + CLOUD → structure: cards, footer, hairlines, text.
+   10%  SUN   → the lemon of the logo. CTAs, scroll progress, key words ONLY.
+   ─────────────────────────────────────────────────────────── */
+:root {
+  /* 60 — sky */
+  --sky: #10100f;
+  --sky-deep: #090909;
+  --sky-lite: #211c0c;
+
+  /* 30 — ink + cloud */
+  --ink: #0c0c10;
+  --ink-2: #17181f;
+  --cloud: #efe8e1;
+  --cloud-dim: rgba(239, 232, 225, 0.7);
+  --hair-cloud: rgba(239, 232, 225, 0.22);
+  --hair-ink: rgba(12, 12, 16, 0.18);
+
+  /* 10 — sun */
+  --sun: #f5d900;
+  --on-sun: #0c0c10;
+
+  /* type */
+  --f-display: 'Anybody Variable', 'Noto Kufi Arabic Variable', system-ui, sans-serif;
+  --f-text: 'Readex Pro Variable', system-ui, sans-serif;
+
+  /* motion — no default ease-in-out anywhere */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.7, 0, 0.2, 1);
+
+  /* layout */
+  --gutter: clamp(18px, 4.2vw, 64px);
+  --nav-h: 64px;
+  --radius: 18px;
+}
